@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agrotech Labs — iOS Apps</title>
+<meta name="description" content="Agrotech Labs designs and builds native iOS apps. Selected work: Agro Booking, Hired Harbor and Aya Market.">
+<meta property="og:title" content="Agrotech Labs">
+<meta property="og:description" content="Native iOS apps, designed and built end to end.">
+<link rel="icon" href="assets/agro.jpg">
+<style>
+  :root {
+    --bg: #fafaf7;
+    --fg: #16181a;
+    --muted: #5d6368;
+    --line: #e4e4de;
+    --card: #ffffff;
+    --accent: #2f6b3f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111312;
+      --fg: #ecedea;
+      --muted: #9aa09c;
+      --line: #262a27;
+      --card: #181b19;
+      --accent: #7cc48f;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 32px 0; display: flex; justify-content: space-between; align-items: center; }
+  .brand { font-weight: 650; letter-spacing: -0.01em; text-decoration: none; color: var(--fg); }
+  nav a { color: var(--muted); text-decoration: none; margin-left: 20px; font-size: 15px; }
+  nav a:hover { color: var(--fg); }
+  .hero { padding: 72px 0 56px; }
+  .hero h1 {
+    font-size: clamp(36px, 6vw, 56px);
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    margin: 0 0 20px;
+    font-weight: 700;
+    max-width: 14ch;
+  }
+  .hero p { color: var(--muted); font-size: 19px; max-width: 46ch; margin: 0; }
+  h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    font-weight: 600;
+    margin: 0 0 20px;
+  }
+  .projects { display: grid; gap: 16px; padding-bottom: 64px; }
+  .project {
+    display: grid;
+    grid-template-columns: 88px 1fr;
+    gap: 24px;
+    padding: 28px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+  }
+  .project img {
+    width: 88px;
+    height: 88px;
+    border-radius: 20px;
+    border: 1px solid var(--line);
+  }
+  .project h3 { margin: 0; font-size: 22px; letter-spacing: -0.01em; }
+  .tag { color: var(--muted); font-size: 14px; margin: 2px 0 12px; }
+  .project p { margin: 0 0 16px; }
+  .project ul { margin: 0 0 20px; padding-left: 18px; color: var(--muted); font-size: 15px; }
+  .project li { margin: 2px 0; }
+  .store {
+    display: inline-block;
+    padding: 9px 16px;
+    border-radius: 999px;
+    background: var(--fg);
+    color: var(--bg);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .store:hover { opacity: 0.85; }
+  .about { padding: 48px 0 64px; border-top: 1px solid var(--line); }
+  .about p { max-width: 60ch; margin: 0; }
+  footer { padding: 32px 0 48px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
+  @media (max-width: 560px) {
+    .project { grid-template-columns: 1fr; gap: 16px; padding: 22px; }
+    .project img { width: 72px; height: 72px; border-radius: 16px; }
+    .hero { padding: 40px 0 40px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="/">Agrotech Labs</a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Native iOS apps, built end to end.</h1>
+    <p>Agrotech Labs designs, builds and ships iPhone apps, from first sketch to the App Store.</p>
+  </section>
+
+  <section id="work">
+    <h2>Selected work</h2>
+    <div class="projects">
+
+      <article class="project">
+        <img src="assets/aya.jpg" alt="Aya Market app icon" width="88" height="88">
+        <div>
+          <h3>Aya Market</h3>
+          <div class="tag">Food &amp; Drink · Built for Aya Innovations LLC</div>
+          <p>Grocery delivery for African and Caribbean food in London. Customers shop Ghanaian, Nigerian and Jamaican markets and get same-evening delivery.</p>
+          <ul>
+            <li>Shop by dish: pick a meal and the cart fills with its ingredients</li>
+            <li>Browse by market or by aisle</li>
+            <li>Apple Pay checkout without an account</li>
+          </ul>
+          <a class="store" href="https://apps.apple.com/us/app/id6753122267">View on the App Store</a>
+        </div>
+      </article>
+
+      <article class="project">
+        <img src="assets/hiredharbor.jpg" alt="Hired Harbor app icon" width="88" height="88">
+        <div>
+          <h3>Hired Harbor</h3>
+          <div class="tag">Productivity · Job search</div>
+          <p>A job-search companion for organizing and tracking applications in one place.</p>
+          <ul>
+            <li>Track and bookmark applications</li>
+            <li>Charts of your application activity</li>
+            <li>Export your applications as a CSV report</li>
+          </ul>
+          <a class="store" href="https://apps.apple.com/us/app/hired-harbor/id6477761282">View on the App Store</a>
+        </div>
+      </article>
+
+      <article class="project">
+        <img src="assets/agro.jpg" alt="Agro Booking app icon" width="88" height="88">
+        <div>
+          <h3>Agro Booking</h3>
+          <div class="tag">Utilities · Appointments</div>
+          <p>Appointment booking for everyday services, from haircuts and dental checkups to car service and pet care.</p>
+          <ul>
+            <li>Live provider availability</li>
+            <li>Instant confirmations and reminders</li>
+            <li>Ratings and reviews</li>
+          </ul>
+          <a class="store" href="https://apps.apple.com/us/app/agro-booking/id1666372892">View on the App Store</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h2>About</h2>
+    <p>Agrotech Labs is an independent studio run by Jonathan Nunez, building native iOS apps in Swift and SwiftUI for our own products and for clients.</p>
+  </section>
+
+  <footer>© 2026 Agrotech Labs</footer>
+</div>
+</body>
+</html>
