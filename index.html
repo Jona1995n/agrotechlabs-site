@@ -275,6 +275,13 @@
   .qd.sent form { display: none; }
   .qd.sent .qd-done { display: block; }
   .qd-err { margin: 0; font-size: 14px; color: var(--accent); display: none; }
+  .qd-err a { color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+  .qd-err a:hover { text-decoration-thickness: 2px; }
+  .qd input:-webkit-autofill, .qd input:-webkit-autofill:hover, .qd input:-webkit-autofill:focus {
+    -webkit-text-fill-color: var(--fg);
+    -webkit-box-shadow: 0 0 0 1000px var(--bg) inset;
+    caret-color: var(--fg);
+  }
   @media (max-width: 560px) { .row { grid-template-columns: 1fr; } .qd form { padding: 22px; } }
   .service .ico {
     width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; margin-bottom: 14px;
