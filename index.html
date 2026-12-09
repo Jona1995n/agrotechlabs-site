@@ -134,6 +134,24 @@
     border: 1px solid var(--line);
   }
   .project h3 { margin: 0; font-size: 22px; letter-spacing: -0.01em; }
+  .shots {
+    grid-column: 1 / -1;
+    display: flex; gap: 12px;
+    overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 2px;
+    margin: 4px -28px -28px; padding: 4px 28px 28px;
+    scrollbar-width: thin; scrollbar-color: var(--line) transparent;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 24px), transparent);
+            mask-image: linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 24px), transparent);
+  }
+  .shots img {
+    flex: none; height: 380px; width: auto; aspect-ratio: auto;
+    border-radius: 18px; border: 1px solid var(--line);
+    scroll-snap-align: start;
+    transition: transform .35s cubic-bezier(.2,.8,.2,1);
+  }
+  .project .shots img { width: auto; height: 380px; border-radius: 18px; }
+  .project:hover .shots img { transform: none; }
+  .shots img:hover { transform: translateY(-4px) !important; }
   .tag { color: var(--muted); font-size: 14px; margin: 2px 0 12px; }
   .project p { margin: 0 0 16px; }
   .project ul { margin: 0 0 20px; padding-left: 18px; color: var(--muted); font-size: 15px; }
@@ -184,6 +202,8 @@
   @media (max-width: 560px) {
     .project { grid-template-columns: 1fr; gap: 16px; padding: 22px; }
     .project img { width: 72px; height: 72px; border-radius: 16px; }
+    .project .shots img { height: 300px; }
+    .shots { margin: 0 -22px -22px; padding: 4px 22px 22px; }
     .hero { padding: 40px 0 40px; }
   }
 </style>
@@ -250,6 +270,12 @@
           </ul>
           <a class="store" href="https://apps.apple.com/us/app/hired-harbor/id6477761282">View on the App Store</a>
         </div>
+        <div class="shots" tabindex="0" aria-label="Hired Harbor screenshots">
+          <img src="assets/shots/hiredharbor-1.jpg" alt="Hired Harbor screenshot 1" loading="lazy" decoding="async">
+          <img src="assets/shots/hiredharbor-2.jpg" alt="Hired Harbor screenshot 2" loading="lazy" decoding="async">
+          <img src="assets/shots/hiredharbor-3.jpg" alt="Hired Harbor screenshot 3" loading="lazy" decoding="async">
+          <img src="assets/shots/hiredharbor-4.jpg" alt="Hired Harbor screenshot 4" loading="lazy" decoding="async">
+        </div>
       </article>
 
       <article class="project">
@@ -264,6 +290,12 @@
             <li>Ratings and reviews</li>
           </ul>
           <a class="store" href="https://apps.apple.com/us/app/agro-booking/id1666372892">View on the App Store</a>
+        </div>
+        <div class="shots" tabindex="0" aria-label="Agro Booking screenshots">
+          <img src="assets/shots/agro-1.jpg" alt="Agro Booking screenshot 1" loading="lazy" decoding="async">
+          <img src="assets/shots/agro-2.jpg" alt="Agro Booking screenshot 2" loading="lazy" decoding="async">
+          <img src="assets/shots/agro-3.jpg" alt="Agro Booking screenshot 3" loading="lazy" decoding="async">
+          <img src="assets/shots/agro-4.jpg" alt="Agro Booking screenshot 4" loading="lazy" decoding="async">
         </div>
       </article>
 
@@ -280,6 +312,11 @@
           </ul>
           <a class="store" href="https://apps.apple.com/us/app/agro-chess/id6541750926">View on the App Store</a>
         </div>
+        <div class="shots" tabindex="0" aria-label="Agro Chess screenshots">
+          <img src="assets/shots/agrochess-1.jpg" alt="Agro Chess screenshot 1" loading="lazy" decoding="async">
+          <img src="assets/shots/agrochess-2.jpg" alt="Agro Chess screenshot 2" loading="lazy" decoding="async">
+          <img src="assets/shots/agrochess-3.jpg" alt="Agro Chess screenshot 3" loading="lazy" decoding="async">
+        </div>
       </article>
 
       <article class="project">
@@ -294,6 +331,13 @@
             <li>Apple Pay checkout without an account</li>
           </ul>
           <a class="store" href="https://apps.apple.com/us/app/id6753122267">View on the App Store</a>
+        </div>
+        <div class="shots" tabindex="0" aria-label="Aya Market screenshots">
+          <img src="assets/shots/aya-1.jpg" alt="Aya Market screenshot 1" loading="lazy" decoding="async">
+          <img src="assets/shots/aya-2.jpg" alt="Aya Market screenshot 2" loading="lazy" decoding="async">
+          <img src="assets/shots/aya-3.jpg" alt="Aya Market screenshot 3" loading="lazy" decoding="async">
+          <img src="assets/shots/aya-4.jpg" alt="Aya Market screenshot 4" loading="lazy" decoding="async">
+          <img src="assets/shots/aya-5.jpg" alt="Aya Market screenshot 5" loading="lazy" decoding="async">
         </div>
       </article>
 
