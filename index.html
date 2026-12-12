@@ -181,7 +181,7 @@
   nav a.li::after { display: none; }
   footer .li { margin-left: auto; }
   .brand-name { white-space: nowrap; }
-  @media (max-width: 420px) {
+  @media (max-width: 560px) {
     .brand-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   }
   .contact { padding: 48px 0 72px; border-top: 1px solid var(--line); }
@@ -299,7 +299,14 @@
     .project { grid-template-columns: 1fr; gap: 16px; padding: 22px; }
     .project img { width: 72px; height: 72px; border-radius: 16px; }
     .project .shots img { height: 300px; }
-    nav a { margin-left: 16px; font-size: 14px; }
+    .bar { padding-left: 20px; padding-right: 22px; gap: 12px; }
+    nav a { margin-left: 13px; font-size: 14px; }
+    nav a.li { margin-left: 16px; padding: 4px; margin-right: -4px; }
+  }
+  @media (max-width: 359px) {
+    .bar { padding-left: 16px; padding-right: 18px; }
+    nav a { margin-left: 10px; font-size: 13px; }
+    nav a.li { margin-left: 12px; }
     .brand { font-size: 15px; }
     .shots { margin: 0 -22px -22px; padding: 4px 22px 22px; }
     .hero { padding: 40px 0 40px; }
