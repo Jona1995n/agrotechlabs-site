@@ -299,14 +299,11 @@
     .project { grid-template-columns: 1fr; gap: 16px; padding: 22px; }
     .project img { width: 72px; height: 72px; border-radius: 16px; }
     .project .shots img { height: 300px; }
-    .bar { padding-left: 20px; padding-right: 22px; gap: 12px; }
-    nav a { margin-left: 13px; font-size: 14px; }
-    nav a.li { margin-left: 16px; padding: 4px; margin-right: -4px; }
-  }
-  @media (max-width: 359px) {
-    .bar { padding-left: 16px; padding-right: 18px; }
-    nav a { margin-left: 10px; font-size: 13px; }
-    nav a.li { margin-left: 12px; }
+    .bar { padding-left: 18px; padding-right: 22px; gap: 10px; }
+    .brand { flex-shrink: 0; }
+    nav { min-width: 0; gap: clamp(8px, 3vw, 16px); }
+    nav a { margin-left: 0; white-space: nowrap; font-size: clamp(12.5px, 3.6vw, 14px); }
+    nav a.li { flex-shrink: 0; margin-left: 4px; }
     .brand { font-size: 15px; }
     .shots { margin: 0 -22px -22px; padding: 4px 22px 22px; }
     .hero { padding: 40px 0 40px; }
