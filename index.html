@@ -150,6 +150,7 @@
     transition: transform .35s cubic-bezier(.2,.8,.2,1);
   }
   .project .shots img { width: auto; height: 380px; border-radius: 18px; }
+  .project .shots img.web { border-radius: 12px; }
   .project:hover .shots img { transform: none; }
   .shots img:hover { transform: translateY(-4px) !important; }
   .tag { color: var(--muted); font-size: 14px; margin: 2px 0 12px; }
@@ -301,6 +302,7 @@
     .project { grid-template-columns: 1fr; gap: 16px; padding: 22px; }
     .project img { width: 72px; height: 72px; border-radius: 16px; }
     .project .shots img { height: 300px; }
+    .project .shots img.web { height: auto; width: min(480px, calc(100vw - 72px)); align-self: center; }
     .bar { padding-left: 18px; padding-right: 22px; gap: 10px; }
     .brand { flex-shrink: 0; }
     nav { min-width: 0; gap: clamp(8px, 3vw, 16px); }
@@ -455,7 +457,7 @@
         <img src="assets/revano.jpg" alt="REVANO logo" width="88" height="88">
         <div>
           <h3>REVANO</h3>
-          <div class="tag">Website · Collision repair · Tri-State Area</div>
+          <div class="tag">Website · Collision repair · Tri-State Area · Built for REVANO</div>
           <p>The website for REVANO, a collision repair network serving drivers in New York City, White Plains, Stamford and New Rochelle. It covers towing, collision repair, glass and insurance claims, and gets drivers to a free estimate quickly.</p>
           <ul>
             <li>Free estimate and tow requests from every page</li>
@@ -465,11 +467,13 @@
           <a class="store" href="https://www.revanohq.com/" target="_blank" rel="noopener">Visit the website</a>
         </div>
         <div class="shots" tabindex="0" aria-label="REVANO website screenshots">
-          <img src="assets/shots/revano-1.jpg?v=2" alt="REVANO website screenshot 1" loading="lazy" decoding="async">
-          <img src="assets/shots/revano-2.jpg?v=2" alt="REVANO website screenshot 2" loading="lazy" decoding="async">
-          <img src="assets/shots/revano-3.jpg?v=2" alt="REVANO website screenshot 3" loading="lazy" decoding="async">
-          <img src="assets/shots/revano-4.jpg?v=2" alt="REVANO website screenshot 4" loading="lazy" decoding="async">
-          <img src="assets/shots/revano-5.jpg?v=2" alt="REVANO website screenshot 5" loading="lazy" decoding="async">
+          <img class="web" src="assets/shots/revano-web-1.jpg?v=2" alt="REVANO website, homepage on desktop" width="608" height="380" loading="lazy" decoding="async">
+          <img class="web" src="assets/shots/revano-web-2.jpg?v=2" alt="REVANO website, services on desktop" width="608" height="380" loading="lazy" decoding="async">
+          <img class="web" src="assets/shots/revano-web-3.jpg?v=2" alt="REVANO website, how it works on desktop" width="608" height="380" loading="lazy" decoding="async">
+          <img src="assets/shots/revano-1.jpg?v=2" alt="REVANO website, homepage on mobile" loading="lazy" decoding="async">
+          <img src="assets/shots/revano-2.jpg?v=2" alt="REVANO website, trust badges on mobile" loading="lazy" decoding="async">
+          <img src="assets/shots/revano-4.jpg?v=2" alt="REVANO website, services on mobile" loading="lazy" decoding="async">
+          <img src="assets/shots/revano-5.jpg?v=2" alt="REVANO website, how it works on mobile" loading="lazy" decoding="async">
         </div>
       </article>
 
