@@ -177,6 +177,9 @@
   .store::after { content: "→"; display: inline-block; margin-left: 6px; transition: transform .2s; }
   .store:hover { background: var(--accent); color: #fff; }
   .store:hover::after { transform: translateX(3px); }
+  .store.alt { background: transparent; color: var(--fg); box-shadow: inset 0 0 0 1px var(--line); margin-left: 8px; }
+  .store.alt:hover { background: var(--accent); color: #fff; box-shadow: none; }
+  .soon { display: flex; align-items: center; gap: 8px; margin: 14px 0 0; color: var(--muted); font-size: 14px; }
   .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1); }
   .reveal.in { opacity: 1; transform: none; }
   footer { display: flex; align-items: center; gap: 10px; }
@@ -418,7 +421,7 @@
       </article>
 
       <article class="project">
-        <img src="assets/agrochess.jpg" alt="Agro Chess app icon" width="88" height="88">
+        <img src="assets/agrochess.jpg?v=2" alt="Agro Chess app icon" width="88" height="88">
         <div>
           <h3>Agro Chess</h3>
           <div class="tag">Games · Chess</div>
@@ -429,12 +432,15 @@
             <li>One tap back to the menu to start a new game</li>
           </ul>
           <a class="store" href="https://apps.apple.com/us/app/agro-chess/id6541750926">View on the App Store</a>
+          <a class="store alt" href="https://agrotechlabs.com/games/agrochess/">Play in your browser</a>
           <a class="policy" href="agrochess/privacy/">Privacy policy</a>
+          <p class="soon"><span class="badge">Soon</span> Android version coming soon</p>
         </div>
         <div class="shots" tabindex="0" aria-label="Agro Chess screenshots">
-          <img src="assets/shots/agrochess-1.jpg?v=2" alt="Agro Chess screenshot 1" loading="lazy" decoding="async">
-          <img src="assets/shots/agrochess-2.jpg?v=2" alt="Agro Chess screenshot 2" loading="lazy" decoding="async">
-          <img src="assets/shots/agrochess-3.jpg?v=2" alt="Agro Chess screenshot 3" loading="lazy" decoding="async">
+          <img src="assets/shots/agrochess-1.jpg?v=3" alt="Agro Chess screenshot 1" loading="lazy" decoding="async">
+          <img src="assets/shots/agrochess-2.jpg?v=3" alt="Agro Chess screenshot 2" loading="lazy" decoding="async">
+          <img src="assets/shots/agrochess-3.jpg?v=3" alt="Agro Chess screenshot 3" loading="lazy" decoding="async">
+          <img src="assets/shots/agrochess-4.jpg?v=3" alt="Agro Chess screenshot 4" loading="lazy" decoding="async">
         </div>
       </article>
 
