@@ -308,10 +308,12 @@
   .policy:hover { color: var(--fg); }
   .store-row { display: inline-grid; grid-template-columns: 1fr 1fr; gap: 8px; vertical-align: middle; }
   .store-row .store { margin: 0; text-align: center; white-space: nowrap; }
+  .store-row .short { display: none; }
   @media (max-width: 560px) {
     .store-row { display: grid; width: 100%; }
     .store-row .store { padding: 10px 8px; }
     .store-row .long { display: none; }
+    .store-row .short { display: inline; }
     .store-row + .policy { display: inline-block; margin: 14px 0 0; }
   }
   footer { padding: 32px 0 48px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
@@ -423,7 +425,10 @@
             <li>Charts of your application activity</li>
             <li>Export your applications as a CSV report</li>
           </ul>
-          <a class="store" href="https://apps.apple.com/us/app/hired-harbor/id6477761282">View on the App Store</a>
+          <div class="store-row">
+            <a class="store" href="https://apps.apple.com/us/app/hired-harbor/id6477761282"><span class="long">View on the </span>App Store</a>
+            <a class="store alt" href="https://www.hiredharbor.com/" target="_blank" rel="noopener"><span class="long">Visit the website</span><span class="short">Website</span></a>
+          </div>
         </div>
         <div class="shots" tabindex="0" aria-label="Hired Harbor screenshots">
           <img src="assets/shots/hiredharbor-1.jpg?v=4" alt="Hired Harbor screenshot 1" loading="lazy" decoding="async">
